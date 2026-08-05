@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LEXIFUME | Haute Perfumery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-announcement">
+    <span>Complimentary Express Delivery & Sample Pack on Orders Above PKR 15,000</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo">LEXIFUME</a>
+
+      <nav class="nav-menu">
+        <a href="#home" class="nav-item">Home</a>
+        <a href="#new-arrivals" class="nav-item">New Arrivals</a>
+        <a href="#best-sellers" class="nav-item">Best Sellers</a>
+        <a href="#catalog" class="nav-item">All Extraits</a>
+        <a href="#legacy" class="nav-item">Legacy</a>
+        <a href="#reviews" class="nav-item">Reviews</a>
+        <a href="#contact" class="nav-item">Contact</a>
+        <a href="#employee-portal" class="nav-item employee-link"><i class="fa-solid fa-id-badge"></i> Staff Portal</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="action-btn" id="cartTrigger">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-subtitle">Haute Perfumery</span>
+        <h1 class="hero-title">A Symphony of Rare Botanicals</h1>
+        <p class="hero-description">Discretely hand-blended in small artisan batches using sustainable raw extracts sourced across six continents.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">Explore Catalog</a>
+          <a href="#new-arrivals" class="btn btn-secondary">New Arrivals</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=1000&q=80" alt="Lexifume Perfume Bottle">
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-bar">
+    <div class="trust-container">
+      <div class="trust-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+          <h4>Express Shipping</h4>
+          <p>Worldwide trackable delivery</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-vial"></i>
+        <div>
+          <h4>Complimentary Samples</h4>
+          <p>Included with every bottle</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-leaf"></i>
+        <div>
+          <h4>100% Sustainable</h4>
+          <p>Cruelty-free botanical oils</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="new-arrivals" class="catalog-section" style="background: var(--bg-surface);">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Fresh Release</span>
+        <h2 class="section-title">New Arrivals</h2>
+      </div>
+      <div class="product-grid" id="newArrivalsGrid"></div>
+    </div>
+  </section>
+
+  <section class="commercial-section">
+    <div class="commercial-overlay">
+      <span class="section-tag" style="color: #ffffff;">Commercial Campaign</span>
+      <h2 class="commercial-title">The Spirit of Elegance</h2>
+      <p class="commercial-desc">Watch our 2026 Haute Perfumery campaign shot on location in Grasse, France.</p>
+      <button class="btn btn-primary" onclick="alert('Playing Campaign Film...')"><i class="fa-solid fa-play"></i> Watch Campaign</button>
+    </div>
+  </section>
+
+  <section id="best-sellers" class="catalog-section">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Most Coveted</span>
+        <h2 class="section-title">Best Sellers & Popular Editions</h2>
+      </div>
+      <div class="product-grid" id="bestSellersGrid"></div>
+    </div>
+  </section>
+
+  <section id="catalog" class="catalog-section" style="background: var(--bg-surface);">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">The Complete Atelier</span>
+        <h2 class="section-title">All Extraits</h2>
+      </div>
+
+      <div class="controls-wrapper">
+        <div class="search-field">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="catalogSearch" placeholder="Search by name or note..." />
+        </div>
+        <div class="filter-pills">
+          <button class="pill-btn active" data-cat="all">All</button>
+          <button class="pill-btn" data-cat="oud">Oud & Amber</button>
+          <button class="pill-btn" data-cat="floral">Floral</button>
+          <button class="pill-btn" data-cat="fresh">Fresh</button>
+          <button class="pill-btn" data-cat="leather">Leather</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <section id="legacy" class="legacy-section">
+    <div class="section-container">
+      <div class="legacy-grid">
+        <div class="legacy-content">
+          <span class="section-tag">Est. 1924</span>
+          <h2 class="section-title">A Century of Botanical Legacy</h2>
+          <p>Founded over a century ago, LEXIFUME was built on an uncompromising vision: to capture pure botanical essences without synthetic shortcuts.</p>
+          <p>Every bottle in our collection is matured in traditional French oak barrels, keeping alive an artisanal tradition passed down through four generations of master perfumers.</p>
+        </div>
+        <div class="legacy-media">
+          <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=800&q=80" alt="LEXIFUME Legacy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="reviews-section">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Client Impressions</span>
+        <h2 class="section-title">Patron Feedback & Ratings</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Royal Oud Absolute has a depth unlike anything in modern fragrance stores. The scent trail easily lasts 14+ hours."</p>
+          <h4 class="reviewer">- Dr. Hamza A.</h4>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"The packaging is immaculate. Unboxing Velvet Rose felt like opening a luxury jewel box."</p>
+          <h4 class="reviewer">- Sarah K.</h4>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Extremely quick delivery and the two complimentary sample vials allowed me to test before unsealing."</p>
+          <h4 class="reviewer">- Tariq M.</h4>
+        </div>
+      </div>
+
+      <div class="review-form-box">
+        <h3>Leave an Impression</h3>
+        <form onsubmit="event.preventDefault(); alert('Thank you for submitting your review!'); this.reset();">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required />
+            <select required>
+              <option value="">Select Rating</option>
+              <option value="5">★★★★★ (5/5)</option>
+              <option value="4">★★★★☆ (4/5)</option>
+              <option value="3">★★★☆☆ (3/5)</option>
+            </select>
+          </div>
+          <textarea rows="3" placeholder="Share your experience with our extraits..." required></textarea>
+          <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Submit Review</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="employee-portal" class="employee-section">
+    <div class="section-container">
+      <div class="employee-card">
+        <div class="employee-header">
+          <i class="fa-solid fa-id-badge"></i>
+          <div>
+            <span class="section-tag">Internal Access</span>
+            <h2>Employee Purchase Portal</h2>
+          </div>
+        </div>
+        <p>LEXIFUME team members are eligible for corporate discounts on all standard extraits. Enter your employee verification code below to apply your discount to the current session.</p>
+        
+        <form class="employee-form" onsubmit="applyEmployeeDiscount(event)">
+          <input type="text" id="employeeId" placeholder="Enter Employee ID / Access Code" required />
+          <button type="submit" class="btn btn-primary">Activate Employee Discount</button>
+        </form>
+        <div id="employeeStatus" class="employee-status"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact The Atelier</h2>
+        <p class="section-desc">Have a question about a bespoke fragrance or an existing order? Our team is at your service.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <a href="https://wa.me/923001234567" target="_blank" class="info-card whatsapp-card">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              <h4>WhatsApp Concierge</h4>
+              <p>Instant support: +92 300 1234567</p>
+            </div>
+          </a>
+
+          <div class="info-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email Support</h4>
+              <p>concierge@lexifume.com</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Atelier Hotline</h4>
+              <p>+92 (42) 111-539-438</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Flagship Boutique</h4>
+              <p>108 Luxury Boulevard, Phase 5, DHA, Lahore</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out. Our concierge will respond shortly.'); this.reset();">
+          <div class="form-group">
+            <input type="text" placeholder="Your Full Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email Address" required />
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Subject / Order Number" required />
+          </div>
+          <div class="form-group">
+            <textarea rows="4" placeholder="How may we assist you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>&copy; 2026 LEXIFUME Haute Perfumery. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Shopping Bag</h3>
+      <button id="closeCart">&times;</button>
+    </div>
+    <div class="cart-body" id="cartItemsContainer"></div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal:</span>
+        <span id="cartSubtotalAmount">PKR 0</span>
+      </div>
+      <button class="btn btn-primary" style="width: 100%;" onclick="alert('Proceeding to Secure Checkout...')">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
